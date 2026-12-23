@@ -1,0 +1,49 @@
+{
+  "festival_guide_fox": {
+    "mid": ["灯芯里有谁在吹气？", "别慌，我替你挡风。"],
+    "boss": ["你带来的影子多了一条。", "借我一盏灯，照照它。"]
+  },
+  "oni_market_leader": {
+    "mid": ["账上多了一百双脚。", "脚印往哪个摊子去？"],
+    "boss": ["那道影子买走了月亮。", "我去竹林找它讨回来。"]
+  },
+  "bamboo_illusionist": {
+    "mid": ["我走了三遍，还是这根竹。", "跟紧我，别跟着影子。"],
+    "boss": ["抬头看，月亮挂在山腰。", "是有人把它当灯笼提着。"]
+  },
+  "mountain_wind_tengu": {
+    "mid": ["头条！月亮长出了脚！", "先告诉我它往哪儿跑。"],
+    "boss": ["山后鼓声一响，风就倒转。", "那我趁鼓声停时过去。"]
+  },
+  "banquet_oni_princess": {
+    "mid": ["咚、咚，第三拍点你的名！", "点到我时，我就让开。"],
+    "boss": ["那轮月亮是今晚的酒盏。", "天要亮了，该还给夜空了。"],
+    "lead_in": {
+      "name": "席间双拍",
+      "steps": [
+        {"pattern":"drum","count":8,"speed":2.7,"after":42,"cue":"起拍 · 等加速"},
+        {"pattern":"drum","count":8,"speed":2.7,"after":78,"cue":"应拍 · 借隙移动"}
+      ]
+    },
+    "interlude": {
+      "name": "宴鼓点名",
+      "steps": [
+        {"pattern":"drum","count":16,"speed":2.8,"after":42,"cue":"一鼓 · 看环隙"},
+        {"pattern":"drum","count":16,"speed":2.8,"after":54,"cue":"二鼓 · 留退路"},
+        {"pattern":"aim","count":7,"speed":3.1,"after":102,"cue":"点名 · 引弹侧移"}
+      ]
+    }
+  },
+  "hyakki_night_festival_god": {
+    "mid": ["灯门开两次，第三次是倒影。", "记住真门，再等它折返。"],
+    "boss": ["月亮归天，夜祭就要散了。", "留一盏灯，明年再相会。"],
+    "interlude": {
+      "name": "双门照影",
+      "steps": [
+        {"pattern":"gate","count":12,"speed":2.9,"after":62,"cue":"初门 · 寻缺口"},
+        {"pattern":"gate","count":12,"speed":2.9,"after":76,"cue":"次门 · 换侧"},
+        {"pattern":"mirror","count":9,"speed":2.65,"after":60,"cue":"倒影 · 等折返"}
+      ]
+    }
+  }
+}
