@@ -1,3 +1,2 @@
-# The replay signature includes the exact bytes of this catalog.
-stages.json text eol=lf
-encounters.json text eol=lf
+# Preserve signed catalogs exactly, including any mixed line endings.
+*.json -text
